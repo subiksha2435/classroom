@@ -1,0 +1,8 @@
+{
+  "name": "classroom-smart-display",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^2.0.2"
+  }
+}

@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f9f9f9;
+  color: #222;
+}
+
+/* HEADER */
+.top-bar {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  background: #7b1336;
+  border-bottom: 6px solid #f2b705;
+}
+
+.logo {
+  height: 65px;
+  margin-right: 20px;
+}
+
+.title h1 {
+  margin: 0;
+  font-size: 30px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: #ffe9a6;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 14px;
+}
+
+/* SECTIONS */
+.box {
+  margin: 25px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  border-left: 8px solid #7b1336;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.box h2 {
+  margin-top: 0;
+  color: #7b1336;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* ITEMS */
+.item {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f2f2f2;
+  border-radius: 6px;
+  font-size: 20px;
+}
+
+.item b {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* POSTER */
+.poster {
+  margin-top: 10px;
+  max-width: 100%;
+  max-height: 250px;
+  border-radius: 8px;
+}
+
+/* URGENT */
+.highlight {
+  border: 3px solid #e63946;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0.7; }
+}
+
+/* VISIBILITY */
+.hidden { display: none; }
+
+/* CLASS IN PROGRESS */
+.center {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f88db0, #291584);
+  color: white;
+  text-align: center;
+}
+
+.center h1 {
+  font-size: 48px;
+  text-transform: uppercase;
+}
+
+/* LOGO ON CLASS-IN-PROGRESS SCREEN */
+.center-logo {
+  height: 400px;   /* BIG & CLEAR */
+  margin-bottom: 80px;
+}

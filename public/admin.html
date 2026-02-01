@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ADMIN PANEL</title>
+<style>
+body {
+  font-family: "Segoe UI", Arial;
+  background: #f5f5f5;
+  padding: 40px;
+}
+.card {
+  max-width: 720px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  border-top: 6px solid #7b1336;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.admin-logo {
+  display: block;
+  margin: 0 auto 20px;
+  height: 130px;   /* BIGGER LOGO */
+}
+h2 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #7b1336;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+input, textarea, select {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+}
+button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background: #f2b705;
+  border: none;
+  font-size: 17px;
+  font-weight: bold;
+}
+#status {
+  margin-top: 15px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<img src="logo.png" class="admin-logo">
+
+<h2>ADMIN PANEL</h2>
+
+<label>Title</label>
+<input id="title">
+
+<label>Message</label>
+<textarea id="message"></textarea>
+
+<label>Poster</label>
+<input type="file" id="poster" accept="image/*">
+
+<label>Priority</label>
+<select id="priority">
+  <option value="urgent">URGENT</option>
+  <option value="upcoming">UPCOMING</option>
+  <option value="info">INFORMATION</option>
+</select>
+
+<label>Department</label>
+<select id="dept">
+  <option value="ALL">ALL</option>
+  <option>ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</option>
+  <option>COMPUTER SCIENCE AND BUSINESS SYSTEMS</option>
+  <option>COMPUTER SCIENCE ENGINEERING</option>
+  <option>INFORMATION TECHNOLOGY</option>
+  <option>ELECTRONICS AND COMMUNICATION ENGINEERING</option>
+  <option>ELECTRICAL AND ELECTRONICS ENGINEERING</option>
+  <option>MECHANICAL ENGINEERING</option>
+  <option>CIVIL ENGINEERING</option>
+  <option>BIOMEDICAL ENGINEERING</option>
+</select>
+
+<label>Year</label>
+<select id="year">
+  <option value="ALL">ALL</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+</select>
+
+<button onclick="add()">POST ANNOUNCEMENT</button>
+<p id="status"></p>
+</div>
+
+<script>
+function add() {
+  const fd = new FormData();
+  fd.append("title", title.value);
+  fd.append("message", message.value);
+  fd.append("priority", priority.value);
+  fd.append("dept", dept.value);
+  fd.append("year", year.value);
+  if (poster.files[0]) fd.append("poster", poster.files[0]);
+
+  fetch("/api/announcements", { method: "POST", body: fd })
+    .then(() => status.innerText = "✅ POSTED SUCCESSFULLY");
+}
+</script>
+
+</body>
+</html>

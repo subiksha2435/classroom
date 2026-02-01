@@ -1,0 +1,113 @@
+[
+  {
+    "title": "WWWWWWWWWWWW",
+    "message": "RRRRRRRR",
+    "priority": "info",
+    "dept": "CSE",
+    "year": "1"
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": null
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": null
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": null
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": null
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": "/posters/1769957246878-logo.png"
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": "/posters/1769957247373-logo.png"
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": "/posters/1769957248275-logo.png"
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": "/posters/1769957248574-logo.png"
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "2",
+    "poster": "/posters/1769957251625-logo.png"
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "upcoming",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "3",
+    "poster": "/posters/1769957348801-logo.png"
+  },
+  {
+    "title": "rrrrrrrrrrrrrrr",
+    "message": "wwwwwwwww",
+    "priority": "urgent",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "3",
+    "poster": "/posters/1769957382182-logo.png"
+  },
+  {
+    "title": "Cohort 14",
+    "message": "An important event has been scheduled for Cohort 14. Please check the displayed poster for complete details and make sure to participate.",
+    "priority": "info",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "3",
+    "poster": "/posters/1769959610946-WhatsApp Image 2026-02-01 at 11.09.13 AM.jpeg"
+  },
+  {
+    "title": "COHORT 15",
+    "message": "All students of Cohort 15 are requested to take note of the latest academic updates displayed. Kindly follow the instructions carefully and adhere to the given timelines.",
+    "priority": "urgent",
+    "dept": "COMPUTER SCIENCE AND BUSINESS SYSTEMS",
+    "year": "3",
+    "poster": "/posters/1769960322125-WhatsApp Image 2026-02-01 at 11.09.13 AM.jpeg"
+  }
+]
